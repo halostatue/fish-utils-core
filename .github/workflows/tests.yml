@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
         with:
           egress-policy: block
           allow-sudo: false
@@ -47,11 +47,11 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: fish-shop/install-fish-shell@948417ca21b8789ef8954625db3035148e53ac74 # v2.1.29
-      - uses: fish-shop/indent-check@f73ce7c50dcb1bd881d70b91dd7986db427dc063 # v2.2.120
-      - uses: fish-shop/syntax-check@0fb845a43205c9b67827d8f7af0b6b7cfb59095d # v2.2.118
-      - uses: fish-shop/install-plugin@450a337f4e2d613c2b8cf66bc0454801ea38d4c3 # v2.3.122
+      - uses: fish-shop/install-fish-shell@b93ff71cb0566d1d461927fd0f182ae7a777a8d6 # v2.1.36
+      - uses: fish-shop/indent-check@73078636eddc9a17cafcf779ba5d49924c196e21 # v2.2.127
+      - uses: fish-shop/syntax-check@8ab25d368e519c70da7270bd91bec6d0aed433bb # v2.2.125
+      - uses: fish-shop/install-plugin@39273f573fdcbb30892834e1d5b75e3727b10d03 # v2.3.129
         with:
           plugin-manager: fisher
           plugins: IlanCosman/clownfish
-      - uses: fish-shop/run-fishtape-tests@9f0e79359f472f05781a1eedd5c47013159db9de # v2.3.122
+      - uses: fish-shop/run-fishtape-tests@265f30c3b8998c6f77b250c1d6ba2bbb5962c0bf # v2.3.129

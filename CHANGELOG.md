@@ -1,4 +1,4 @@
-# fish-utils-core Changelog
+# Fish-Utils-Core Changelog
 
 ## 3.3.0 / 2026-07-05
 
@@ -10,8 +10,8 @@
 
 ## 3.1.2 / 2025-01-05
 
-- Fix a bug in `list_clean` introduced in 3.1.1. It would have been caught if I
-  had run tests.
+- Fix a bug in `list_clean` introduced in 3.1.1. It would have been caught if
+  I had run tests.
 
 ## 3.1.1 / 2025-01-05
 
@@ -59,7 +59,8 @@
 - Renamed remaining `is:*` and `list:*` functions to `is_` and `list_`.
 
 - Added macOS Sequoia to `__macos_version_to_comparable` and made it easier to
-  work with for the current version (`__macos_version_to_comparable --current`).
+  work with for the current version
+  (`__macos_version_to_comparable --current`).
 
 - Added comments to help identify the source of plugins when installed with
   Fisher.
@@ -71,10 +72,11 @@
 
 ## 2.1.1
 
-- Fixed a bug in `__macos_version_to_comparable` and `is:mac` where comparisons
-  could not be performed correctly.
+- Fixed a bug in `__macos_version_to_comparable` and `is:mac` where
+  comparisons could not be performed correctly.
 
-- Switched from using `matchai/fish-mock` to `IlanCosman/clownfish` for mocking.
+- Switched from using `matchai/fish-mock` to `IlanCosman/clownfish` for
+  mocking.
 
 - Added additional documentation files.
 
@@ -83,8 +85,8 @@
 ## 2.1.0
 
 - Fixed a bug in `is:mac` where modern versions of macOS were not properly
-  detected, and improved the comparison mechanism. Added support for versions up
-  to Ventura (macOS 13).
+  detected, and improved the comparison mechanism. Added support for versions
+  up to Ventura (macOS 13).
 
 ## 2.0.0
 
@@ -94,19 +96,19 @@
 - Removed `is:mac-at-least`. There is no replacement.
 
 - Removed `path:after`, `path:before` as unnecessary ports of functionality
-  missing from zsh. Fish supports this natively: `set -a VAR value` (append) and
-  `set -p VAR value` (prepend). Newer versions of Fish also include
+  missing from zsh. Fish supports this natively: `set -a VAR value` (append)
+  and `set -p VAR value` (prepend). Newer versions of Fish also include
   `fish_add_path`, which handles this more elegantly and can modify either
   `$PATH` or `$fish_user_paths` directly in a stable manner.
 
-- Reworked `path:clean` and `path:unique` as `list_clean` and `list_uniq`. These
-  do not work on variables directly, but are instead intended to be used as
-  values to `set`.
+- Reworked `path:clean` and `path:unique` as `list_clean` and `list_uniq`.
+  These do not work on variables directly, but are instead intended to be used
+  as values to `set`.
 
 - Removed `path:make_unique`. There is no replacement.
 
-- Significant update to the tests, plus fixed an issue where the functions being
-  tested are not the functions in the repo.
+- Significant update to the tests, plus fixed an issue where the functions
+  being tested are not the functions in the repo.
 
 ## 1.2.1
 
@@ -123,8 +125,8 @@
 
 ## 1.1
 
-- Add `fishtape` tests for all functions. This required rewriting some functions
-  to be more testable (specifically `is:ubuntu`).
+- Add `fishtape` tests for all functions. This required rewriting some
+  functions to be more testable (specifically `is:ubuntu`).
 
 - Add various `dict:*` functions for dictionary-like operations.
 
@@ -135,6 +137,6 @@
 ## 1.0
 
 - Create halostatue/fish-utils-core as a trimmed-down version of
-  halostatue/fish-utils. This implements the _minimum_ functionality required to
-  support other fish plug-ins I have created. halostatue/fish-utils now depends
-  on halostatue/fish-utils-core.
+  halostatue/fish-utils. This implements the _minimum_ functionality required
+  to support other fish plug-ins I have created. halostatue/fish-utils now
+  depends on halostatue/fish-utils-core.
