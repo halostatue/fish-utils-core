@@ -1,0 +1,9 @@
+[env]
+PROJECT_BASE = "@halostatue/fish-utils-core"
+
+[tools]
+"aqua:fish-shell/fish-shell" = "4"
+pinact = "5.0"
+rumdl = "0.4"
+vale = "3.33"
+zizmor = "1.33"

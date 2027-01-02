@@ -2,13 +2,7 @@
 
 @echo (status basename)
 
-source (status dirname)"/../functions/is_os.fish"
-source (status dirname)"/../functions/is_linux.fish"
-
-function teardown
-    mock --erase uname
-    mock --erase cat '*'
-end
+source (status dirname)"/support/mock.fish"
 
 @test "is_linux is true when the current OS is a Linux" (
     mock uname -s "echo Linux"

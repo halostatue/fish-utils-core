@@ -1,4 +1,4 @@
-# Halostatue/fish-Utils-Core
+# `halostatue/fish-utils-core`
 
 [![Version][version]](https://github.com/halostatue/fish-utils-core/releases)
 [![MIT](https://img.shields.io/badge/licence-MIT-blue?style=for-the-badge "MIT")](https://github.com/halostatue/fish-utils-core/blob/main/LICENCE.md)
@@ -41,7 +41,7 @@ is_mac sequoia; and echo Sequoia; or echo Not macOS or Sequoia
 Returns true if `fish` is running on macOS and in a recognized terminal based
 on the terminal bundle ID as reported in `$__CFBundleId`.
 
-Currently, Alacritty, iTerm2, Apple Terminal, kitty, Wezterm, and GhosTTY are
+Currently, Alacritty, iTerm2, Apple Terminal, kitty, Wezterm, and Ghostty are
 recognized. Contributions are welcome to expand this.
 
 ### `list_unique`

@@ -2,14 +2,7 @@
 
 @echo (status basename)
 
-source (status dirname)"/../functions/__macos_version_to_comparable.fish"
-source (status dirname)"/../functions/is_os.fish"
-source (status dirname)"/../functions/is_mac.fish"
-source (status dirname)"/../functions/is_mac_terminal.fish"
-
-function teardown
-    mock --erase uname
-end
+source (status dirname)"/support/mock.fish"
 
 @test "is_mac_terminal is false when the current OS is not a macOS" (
     mock uname -s "echo Nope"
@@ -36,12 +29,12 @@ end
     __CFBundleIdentifier=net.kovidgoyal.kitty is_mac_terminal
 ) $status = 0
 
-@test "is_mac_terminal is true when using GhosTTY" (
+@test "is_mac_terminal is true when using Ghostty" (
     mock uname -s "echo Darwin"
     __CFBundleIdentifier=com.mitchellh.ghostty is_mac_terminal
 ) $status = 0
 
-@test "is_mac_terminal is true when using GhosTTY with parameter ghost" (
+@test "is_mac_terminal is true when using Ghostty with parameter ghost" (
     mock uname -s "echo Darwin"
     __CFBundleIdentifier=com.mitchellh.ghostty is_mac_terminal ghost
 ) $status = 0
@@ -56,7 +49,7 @@ end
     __CFBundleIdentifier=somethingUnknown is_mac_terminal
 ) $status = 1
 
-@test "is_mac_terminal is true when using GhosTTY with unknown parameter" (
+@test "is_mac_terminal is true when using Ghostty with unknown parameter" (
     mock uname -s "echo Darwin"
     __CFBundleIdentifier=com.mitchellh.ghostty is_mac_terminal unknown
 ) $status = 1

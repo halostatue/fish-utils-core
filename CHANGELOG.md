@@ -1,4 +1,4 @@
-# Fish-Utils-Core Changelog
+# `fish-utils-core` Changelog
 
 ## 3.3.0 / 2026-07-05
 
@@ -25,7 +25,7 @@
 
 - `is_mac_terminal`:
 
-  - Added GhosTTY as a supported terminal.
+  - Added Ghostty as a supported terminal.
   - Fixed bugs when provided a terminal parameter name.
 
 - Switched from `set --local` to `set --function`.

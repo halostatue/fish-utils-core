@@ -1,4 +1,4 @@
-# Fish-Utils-Core Security Policy
+# `fish-utils-core` Security Policy
 
 ## LLM-Generated Security Report Policy
 
