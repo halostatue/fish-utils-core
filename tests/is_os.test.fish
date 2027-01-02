@@ -2,11 +2,7 @@
 
 @echo (status basename)
 
-source (status dirname)"/../functions/is_os.fish"
-
-function teardown
-    mock --erase uname
-end
+source (status dirname)"/support/mock.fish"
 
 @test "is_os returns false when no arguments are provided" (
     is_os

@@ -2,12 +2,7 @@
 
 @echo (status basename)
 
-source (status dirname)"/../functions/is_os.fish"
-source (status dirname)"/../functions/is_freebsd.fish"
-
-function teardown
-    mock --erase uname
-end
+source (status dirname)"/support/mock.fish"
 
 @test "is_freebsd is true when the current OS is a FreeBSD" (
     mock uname \* "echo FreeBSD"

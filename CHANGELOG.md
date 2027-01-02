@@ -1,4 +1,4 @@
-# Fish-Utils-Core Changelog
+# `fish-utils-core` Changelog
 
 ## 3.3.0 / 2026-07-05
 

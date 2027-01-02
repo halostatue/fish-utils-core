@@ -53,7 +53,9 @@ def display_version(versions) = versions.max
 
 def render(template, binding_source) = ERB.new(template, trim_mode: "-").result(binding_source)
 
-versions = YAML.safe_load_file(File.join(__dir__, "versions.yaml"))
+dir = ENV["MISE_PROJECT_ROOT"]
+
+versions = YAML.safe_load_file(File.join(dir, "versions.yaml"))
 
 entries = versions.map do |v|
   name = v["name"]
@@ -79,16 +81,18 @@ entries = versions.map do |v|
   }
 end
 
+p entries if ENV["DEBUG"] == "true"
+
 # Generate function
 File.write(
-  File.join(__dir__, "functions", "__macos_version_to_comparable.fish"),
+  File.join(dir, "functions", "__macos_version_to_comparable.fish"),
   render(FUNCTION_TEMPLATE, binding)
 )
 
 # Generate completions
 %w[__macos_version_to_comparable is_mac].each do |command|
   File.write(
-    File.join(__dir__, "completions", "#{command}.fish"),
+    File.join(dir, "completions", "#{command}.fish"),
     render(COMPLETION_TEMPLATE, binding)
   )
 end

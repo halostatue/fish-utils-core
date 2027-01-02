@@ -2,14 +2,7 @@
 
 @echo (status basename)
 
-source (status dirname)"/../functions/__macos_version_to_comparable.fish"
-source (status dirname)"/../functions/is_os.fish"
-source (status dirname)"/../functions/is_mac.fish"
-
-function teardown
-    mock --erase uname
-    mock --erase sw_vers
-end
+source (status dirname)"/support/mock.fish"
 
 @test "is_mac is true when the current OS is a macOS" (
     mock uname -s "echo Darwin"

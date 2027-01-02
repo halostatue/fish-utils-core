@@ -2,30 +2,13 @@
 
 <!-- SPDX-License-Identifier: MIT -->
 
-`halostatue/fish-utils-core` is copyright © 2020-2026 Austin Ziegler and is
-licensed under the MIT license.
+`halostatue/fish-utils-core` is copyright © 2020-2027 Austin Ziegler and is
+licensed under the [MIT License](licences/MIT.txt).
 
-- SPDX License Description: [MIT][mit]
+`test/support/mock.fish` is copied from [`IlanCosman/clownfish`][clownfish],
+copyright © 2020 by Ilan Cosman.
 
-## MIT License
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- SPDX License: [MIT][spdx-mit]
 
 ## Developer Certificate of Origin
 
@@ -48,5 +31,6 @@ The `Signed-off-by` trailer can be automatically added by git with the `-s` or
 git commit --signoff
 ```
 
-[mit]: https://spdx.org/licenses/MIT.html
+[spdx-mit]: https://spdx.org/licenses/MIT.html
 [trailer]: https://git-scm.com/docs/git-interpret-trailers
+[clownfish]: https://github.com/IlanCosman/clownfish
